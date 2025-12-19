@@ -1,0 +1,81 @@
+/* General Styles */
+body {
+    font-family: "Boldonse", system-ui;
+    font-size: small;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    background: #008080;
+    padding: 15px 20px;
+    color: white;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    position: relative;
+    padding: 5px 0;
+}
+
+.nav-links a:hover {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    background-color:darkgrey;
+    padding: 10px;
+    transition: width 0.3s ease-in-out;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 50px;
+    background: url('banner-home.avif') no-repeat center center/cover;
+    color: #FFFFFF;
+    background-image: url('banner-home.avif'); 
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background:#008080;
+    color: white;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.btn:hover{
+    background-color: green;
+    color:white;
+}
+
+/* Featured Dishes */
+.featured {
+    text-align: center;
+    padding: 40px;
+}
+
+.dish-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.dish img {
+    width: 150px;
+    height: 150px;
+    border-radius: 10px;
+}

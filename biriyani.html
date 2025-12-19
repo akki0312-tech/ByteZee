@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biriyanis by ByteZee</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Boldonse&display=swap" rel="stylesheet">
+    <style>
+   * {
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+    font-family:"Boldonse", system-ui ;
+}
+
+
+.food-card {
+    width: 45%;
+    background: white;
+    border-radius: 15px;
+    border-color: black;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-left: 30px;
+    transition: box-shadow 0.15s ease-in-out;
+}
+.food-card:hover {
+    box-shadow: 0 20px 20px rgba(0, 0, 0, 0.2);
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    font-weight: bold;
+    color: #333;
+    font-family: "Boldonse", system-ui;
+}
+
+.arrow {
+    font-size: 18px;
+    color: #777;
+}
+
+.arrow:hover{
+    cursor:pointer;
+}
+
+.card-info {
+    margin-top: 5px;
+    font-size: 13px;
+    color: #666;
+    font-family: "Boldonse", system-ui;
+}
+
+hr {
+    margin: 10px 0;
+    border:0;
+    height: 1px;
+    background: #ddd;
+}
+
+.card-body {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.food-details {
+    width: 55%;
+}
+
+.veg-icon {
+    font-size: 18px;
+    color: green;
+}
+
+h2 {
+    font-size: 18px;
+    font-weight: bold;
+    color: #222;
+}
+
+body{
+    background-color: lightgray;
+}
+
+.price {
+    font-size: 16px;
+    font-weight: bold;
+    color: #444;
+    margin: 5px 0;
+}
+
+.food-container1 {
+    display: flex;
+    justify-content: center; 
+    gap: 2px;
+    flex-wrap: wrap; 
+}
+
+.details-btn {
+    background: none;
+    border: 1px solid #ddd;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-family: "Boldonse", system-ui;
+    cursor: pointer;
+}
+
+.details-btn:hover {
+    background-color: lightgrey;
+}
+.food-image {
+    position: relative;
+    text-align: center;
+}
+
+.food-image img {
+    width: 140px;
+    border-radius: 10px;
+}
+
+.add-btn {
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: white;
+    color: green;
+    border: 1px solid green;
+    padding: 5px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 20px;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    font-family: "Boldonse", system-ui;
+}
+.add-btn:hover{
+    background-color: green;
+    color:white;
+}
+
+
+
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <a href="home.html">
+        <img src="bytezee.jpg" height="60" width="100"></a>
+        <ul class="nav-links">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="home.html#Menu">Menu</a></li>
+            <li><a href="About.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header style="text-align:center;">
+        
+    </header>
+    <br>
+    <br>
+
+
+
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Food Item Card</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+    <div class="food-container1">
+        <div class="food-card">
+            <div class="card-header">
+                <p style="font-family:Boldonse, system-ui;"><strong>Dindigul Thalapakatti restaurant</strong></p>
+                <span class="arrow">➝</span>
+            </div>
+            <div class="card-info">
+                <span class="rating" style="font-family:Boldonse, system-ui;font-size: 9px;">⭐ 4.3 • 30-35 MINS</span>
+            </div>
+            <hr>
+    
+            <div class="card-body">
+                <div class="food-details">
+                    <h2 style="font-family:Boldonse, system-ui;">Thalapakatti chicken Biriyani</h2>
+                    <p class="price" style="font-family:Boldonse, system-ui;">₹299</p>
+                    <button class="details-btn">More Details</button>
+                </div>
+                <div class="food-image">
+                    <img src="thalappakatti.jpg" alt="Thalapakatti" height="200" width="300">
+                    <button class="add-btn">ADD</button>
+                </div>
+            </div>
+        </div>
+    
+
+
+        <div class="food-card">
+            <div class="card-header">
+                <p style="font-family:Boldonse, system-ui;"><strong>Dindigul Thalapakatti restaurant</strong></p>
+                <span class="arrow">➝</span>
+            </div>
+            <div class="card-info">
+                <span class="rating" style="font-family:Boldonse, system-ui;font-size: 9px;">⭐ 4.6 • 30-35 MINS</span>
+            </div>
+            <hr>
+    
+            <div class="card-body">
+                <div class="food-details">
+                    <h2 style="font-family:Boldonse, system-ui;">Thalapakatti special Mutton Biriyani</h2>
+                    <p class="price" style="font-family:Boldonse, system-ui;">₹399</p>
+                    <button class="details-btn">More Details</button>
+                </div>
+                <div class="food-image">
+                    <img src="thalappakatti-mutton.jpg" alt="Thalapakatti-mutton" height="200" width="300">
+                    <button class="add-btn">ADD</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <br>
+
+    <div class="food-container1">
+        <div class="food-card">
+            <div class="card-header">
+                <p style="font-family:Boldonse, system-ui;"><strong>Ambur Star Biriyani</strong></p>
+                <span class="arrow">➝</span>
+            </div>
+            <div class="card-info">
+                <span class="rating" style="font-family:Boldonse, system-ui;font-size: 9px;">⭐ 4.0 • 35-40 MINS</span>
+            </div>
+            <hr>
+    
+            <div class="card-body">
+                <div class="food-details">
+                    <h2 style="font-family:Boldonse, system-ui;">Ambur Special Chicken Biriyani</h2>
+                    <p class="price" style="font-family:Boldonse, system-ui;">₹249</p>
+                    <button class="details-btn">More Details</button>
+                </div>
+                <div class="food-image">
+                    <img src="Ambur.jpg" alt="ambur" height="200" width="300">
+                    <button class="add-btn">ADD</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="food-card">
+            <div class="card-header">
+                <p style="font-family:Boldonse, system-ui;"><strong>Travancore restaurant</strong></p>
+                <span class="arrow">➝</span>
+            </div>
+            <div class="card-info">
+                <span class="rating" style="font-family:Boldonse, system-ui;font-size: 9px;">⭐ 4.1 • 20-25 MINS</span>
+            </div>
+            <hr>
+    
+            <div class="card-body">
+                <div class="food-details">
+                    <h2 style="font-family:Boldonse, system-ui;">Kerala Special Beef Biriyani</h2>
+                    <p class="price" style="font-family:Boldonse, system-ui;">₹499</p>
+                    <button class="details-btn">More Details</button>
+                </div>
+                <div class="food-image">
+                    <img src="beef-biriyani.jpg" alt="beef" height="200" width="300">
+                    <button class="add-btn">ADD</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <br>
+    <div class="food-container1">
+        <div class="food-card">
+            <div class="card-header">
+                <p style="font-family:Boldonse, system-ui;"><strong>Mani's Biriyani</strong></p>
+                <span class="arrow">➝</span>
+            </div>
+            <div class="card-info">
+                <span class="rating" style="font-family:Boldonse, system-ui;font-size: 9px;">⭐ 4.2 • 25-35 MINS</span>
+            </div>
+            <hr>
+    
+            <div class="card-body">
+                <div class="food-details">
+                    <h2 style="font-family:Boldonse, system-ui;">Mani's Chicken dum Biriyani</h2>
+                    <p class="price" style="font-family:Boldonse, system-ui;">₹299</p>
+                    <button class="details-btn">More Details</button>
+                </div>
+                <div class="food-image">
+                    <img src="mani's.webp" alt="manis" height="200" width="300">
+                    <button class="add-btn">ADD</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="food-card">
+            <div class="card-header">
+                <p style="font-family:Boldonse, system-ui;">Madurai Muniyandi Vilas</p>
+                <span class="arrow">➝</span>
+            </div>
+            <div class="card-info">
+                <span class="rating" style="font-family:Boldonse, system-ui;font-size: 9px;">⭐ 4.5 • 45-50 MINS</span>
+            </div>
+            <hr>
+    
+            <div class="card-body">
+                <div class="food-details">
+                    <h2 style="font-family:Boldonse, system-ui;">Seeraga Samba Chicken Biriyani</h2>
+                    <p class="price" style="font-family:Boldonse, system-ui;">₹329</p>
+                    <button class="details-btn">More Details</button>
+                </div>
+                <div class="food-image">
+                    <img src="muniyandi.avif" alt="muniyandi" height="200" width="300">
+                    <button class="add-btn">ADD</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <br>
+    <footer class="footer" style="background-color:#73b0b0; color:black;">
+        <br>
+        <div class="footer-content">
+            <h1 class="footer-text" style="font-family:Boldonse, system-ui;margin-left: 20px;font-size: xx-large;">Enjoy every Bite!</h2>
+            <h5 class="footer-subtext" style="font-family: 'Times New Roman', Times, serif;margin-left: 20px; "   >Crafted with ❤ in SSN, India</h5>
+        </div>
+        <div class="footer-menu">
+            <a href="#" class="footer-link">
+                <img src="bytezee.jpg" alt="Bytezee" height="100" width="150" style="margin-left: 20px;"> 
+            </a>
+            <br>
+        </div>
+        <p style="text-align:center;font-family:'Times New Roman', Times, serif">&copy;Copyrights reserved by ByteZee Private Limited. All rights reserved.</p>
+    </footer>
+
+    </body>
+    </html>
